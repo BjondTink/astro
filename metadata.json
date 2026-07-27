@@ -1,0 +1,6 @@
+{
+  "name": "Astrocademy Command Center",
+  "description": "Daily YouTube horoscope content generation engine & performance analytics dashboard for Astrocademy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
